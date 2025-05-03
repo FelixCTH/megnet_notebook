@@ -19,3 +19,8 @@ The project uses the following Python libraries:
 - `ase`
 - `matplotlib`
 - `numpy`
+
+
+## References
+- https://github.com/Fung-Lab/MatDeepLearn
+- https://github.com/materialsvirtuallab/megnet
